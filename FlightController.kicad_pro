@@ -661,7 +661,7 @@
         "uuid": "efd7db4a-44fb-48da-8d06-161cfbd0a002"
       }
     ],
-    "used_designators": "D1-2,L1-2,#PWR1-20,U1-4,C1-12,SW1",
+    "used_designators": "#PWR1-20,L1-2,D1-2,U1-4,C1-12,SW1,R1-2",
     "variants": []
   },
   "sheets": [
@@ -676,6 +676,10 @@
     [
       "7825bbe1-77c1-474f-b900-07a7f7e11026",
       "Microcontroller"
+    ],
+    [
+      "0ce156b2-f9d5-47c7-9747-d57438af84df",
+      "Sensors"
     ]
   ],
   "text_variables": {},

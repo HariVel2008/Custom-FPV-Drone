@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 162.56 16.51)
+		(size 68.58 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ce156b2-f9d5-47c7-9747-d57438af84df")
+		(property "Sheetname" "Sensors"
+			(at 162.56 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 162.56 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FlightController"
+				(path "/efd7db4a-44fb-48da-8d06-161cfbd0a002"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 93.98 16.51)
 		(size 64.77 46.99)
 		(exclude_from_sim no)
